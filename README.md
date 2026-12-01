@@ -131,7 +131,7 @@ flowchart LR
 ### 第 1 步：拿到代码
 
 ```bash
-git clone https://github.com/fjh77/stm32-storage-fire-guard.git
+git clone https://github.com/fjh77/-.git
 ```
 
 ### 第 2 步：改三处配置
