@@ -131,7 +131,7 @@ flowchart LR
 ### 第 1 步：拿到代码
 
 ```bash
-git clone https://github.com/fjh77/-.git
+git clone https://github.com/fjh77/FireAlarm.git
 ```
 
 ### 第 2 步：改三处配置
@@ -160,7 +160,7 @@ git clone https://github.com/fjh77/-.git
 ## 目录结构
 
 ```
-stm32-storage-fire-guard/
+FireAlarm/
 ├── README.md                  ← 你在这里
 ├── docs/
 │   ├── 01-硬件清单与接线.md     引脚为什么这么分
