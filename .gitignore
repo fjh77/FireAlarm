@@ -1,0 +1,32 @@
+# Keil MDK 编译产物
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.lst
+*.map
+*.htm
+*.crf
+*.dep
+*.uvguix.*
+*.uvoptx.bak
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+
+# CubeMX 备份与日志
+*.mxproject.bak
+.mxproject
+*.ioc.bak
+debug.log
+~$*.docx
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
